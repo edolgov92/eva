@@ -1,0 +1,1866 @@
+{
+  "basePath": "./videos",
+  "outputName": "initial.mp4",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "scenes": [
+    {
+      "name": "---------------- SCENE 1 40/60 ----------------",
+      "layout": "split",
+      "primary": {
+        "file": "a1.mov",
+        "crop": "0,0",
+        "parts": "2.86-10.57"
+      },
+      "secondary": {
+        "file": "bs.mp4",
+        "parts": "0-7.71"
+      },
+      "primaryPercentage": 40,
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,39.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "Додо",
+            "start": 2.96,
+            "end": 3.48
+          },
+          {
+            "word": "Пицца",
+            "start": 3.48,
+            "end": 3.74
+          },
+          {
+            "word": "уволила",
+            "start": 3.74,
+            "end": 4.16
+          },
+          {
+            "word": "курьера",
+            "start": 4.16,
+            "end": 4.66
+          },
+          {
+            "word": "за",
+            "start": 4.66,
+            "end": 4.88
+          },
+          {
+            "word": "то",
+            "start": 4.88,
+            "end": 4.96
+          },
+          {
+            "word": "что",
+            "start": 5.1,
+            "end": 5.12
+          },
+          {
+            "word": "он",
+            "start": 5.12,
+            "end": 5.32
+          },
+          {
+            "word": "укрыл",
+            "start": 5.32,
+            "end": 5.58
+          },
+          {
+            "word": "собаку",
+            "start": 5.58,
+            "end": 6.06
+          },
+          {
+            "word": "корпоративным",
+            "start": 6.18,
+            "end": 6.7
+          },
+          {
+            "word": "пледом",
+            "start": 6.7,
+            "end": 7.06
+          },
+          {
+            "word": "Одним",
+            "start": 7.62,
+            "end": 7.82
+          },
+          {
+            "word": "пледом",
+            "start": 7.82,
+            "end": 8.3
+          },
+          {
+            "word": "И",
+            "start": 8.42,
+            "end": 8.6
+          },
+          {
+            "word": "теперь",
+            "start": 8.6,
+            "end": 8.84
+          },
+          {
+            "word": "компания",
+            "start": 8.84,
+            "end": 9.32
+          },
+          {
+            "word": "теряет",
+            "start": 9.32,
+            "end": 9.78
+          },
+          {
+            "word": "миллионы",
+            "start": 9.78,
+            "end": 10.3
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 2 B ----------------",
+      "layout": "full-secondary",
+      "secondary": {
+        "file": "bs.mp4",
+        "parts": "7.71-19.76"
+      },
+      "audios": [
+        {
+          "file": "a2.mov",
+          "parts": "1.21-13.26"
+        }
+      ],
+      "subtitles": {
+        "preset": "custom",
+        "width": 50,
+        "position": "50,60",
+        "words": [
+          {
+            "word": "Челябинск",
+            "start": 1.32,
+            "end": 2.14,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 110,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "минус",
+            "start": 2.52,
+            "end": 2.7,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 110,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "20",
+            "start": 2.7,
+            "end": 3.22,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 110,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Курьер",
+            "start": 3.64,
+            "end": 3.72,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Михаил",
+            "start": 3.72,
+            "end": 4.2,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "укрыл",
+            "start": 4.2,
+            "end": 4.52,
+            "line": 2,
+            "align": "right",
+            "style": {
+              "fontSize": 140,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "замерзающую",
+            "start": 4.52,
+            "end": 5.24,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "собаку",
+            "start": 5.24,
+            "end": 5.72,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Корпоративным",
+            "start": 5.72,
+            "end": 6.01,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "пледом",
+            "start": 6.01,
+            "end": 7,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 150,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "Управляющая",
+            "start": 7,
+            "end": 7.44,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "уволила",
+            "start": 7.44,
+            "end": 8.22,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "его",
+            "start": 8.22,
+            "end": 8.88,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "в",
+            "start": 8.88,
+            "end": 9.06,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "тот",
+            "start": 9.06,
+            "end": 9.22,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "же",
+            "start": 9.22,
+            "end": 9.36,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 110,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "день",
+            "start": 9.36,
+            "end": 9.68,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 110,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Он",
+            "start": 9.68,
+            "end": 9.74,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "написал",
+            "start": 10.14,
+            "end": 10.26,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "об",
+            "start": 10.26,
+            "end": 10.48,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 120,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "этом",
+            "start": 10.48,
+            "end": 10.68,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 120,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "в",
+            "start": 10.68,
+            "end": 10.96,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 130,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "соцсетях",
+            "start": 10.96,
+            "end": 11.5,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 130,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "И",
+            "start": 11.5,
+            "end": 11.84,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "понеслось...",
+            "start": 11.84,
+            "end": 13,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 3 A ----------------",
+      "layout": "full-primary",
+      "primary": {
+        "file": "a3.mov",
+        "parts": "1.47-14.34"
+      },
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,69.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "Давайте",
+            "start": 1.38,
+            "end": 2.06
+          },
+          {
+            "word": "даже",
+            "start": 2.06,
+            "end": 2.52
+          },
+          {
+            "word": "забудем",
+            "start": 2.52,
+            "end": 2.84
+          },
+          {
+            "word": "на",
+            "start": 2.84,
+            "end": 3.06
+          },
+          {
+            "word": "секунду",
+            "start": 3.06,
+            "end": 3.34
+          },
+          {
+            "word": "про",
+            "start": 3.34,
+            "end": 3.56
+          },
+          {
+            "word": "собаку",
+            "start": 3.56,
+            "end": 4.02
+          },
+          {
+            "word": "ну",
+            "start": 4.1,
+            "end": 4.18
+          },
+          {
+            "word": "хотя",
+            "start": 4.18,
+            "end": 4.5
+          },
+          {
+            "word": "это",
+            "start": 4.5,
+            "end": 4.88
+          },
+          {
+            "word": "безусловно",
+            "start": 4.88,
+            "end": 5.48
+          },
+          {
+            "word": "важно",
+            "start": 5.48,
+            "end": 5.94
+          },
+          {
+            "word": "Человек",
+            "start": 7.02,
+            "end": 7.02
+          },
+          {
+            "word": "уволен",
+            "start": 7.02,
+            "end": 7.5
+          },
+          {
+            "word": "из",
+            "start": 7.5,
+            "end": 7.78
+          },
+          {
+            "word": "за",
+            "start": 7.78,
+            "end": 8.2
+          },
+          {
+            "word": "пледа",
+            "start": 8.2,
+            "end": 8.58
+          },
+          {
+            "word": "из",
+            "start": 8.72,
+            "end": 8.76
+          },
+          {
+            "word": "за",
+            "start": 8.76,
+            "end": 8.9
+          },
+          {
+            "word": "куска",
+            "start": 8.9,
+            "end": 9.14
+          },
+          {
+            "word": "ткани",
+            "start": 9.14,
+            "end": 9.5
+          },
+          {
+            "word": "дешевле",
+            "start": 9.5,
+            "end": 10.12
+          },
+          {
+            "word": "пиццы",
+            "start": 10.12,
+            "end": 10.52
+          },
+          {
+            "word": "из",
+            "start": 10.52,
+            "end": 10.74
+          },
+          {
+            "word": "их",
+            "start": 10.74,
+            "end": 10.9
+          },
+          {
+            "word": "же",
+            "start": 10.9,
+            "end": 11.04
+          },
+          {
+            "word": "меню",
+            "start": 11.04,
+            "end": 11.38
+          },
+          {
+            "word": "Проявил",
+            "start": 11.94,
+            "end": 12.34
+          },
+          {
+            "word": "человечность",
+            "start": 12.34,
+            "end": 12.88
+          },
+          {
+            "word": "на",
+            "start": 12.88,
+            "end": 13.1
+          },
+          {
+            "word": "работе -",
+            "start": 13.1,
+            "end": 13.72
+          },
+          {
+            "word": "Уволен",
+            "start": 13.72,
+            "end": 14.16
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 4 B ----------------",
+      "layout": "full-secondary",
+      "secondary": {
+        "file": "bs.mp4",
+        "parts": "19.76-39.94"
+      },
+      "audios": [
+        {
+          "file": "a4.mov",
+          "parts": "1.23-21.61"
+        }
+      ],
+      "subtitles": {
+        "preset": "custom",
+        "width": 50,
+        "position": "50,60",
+        "words": [
+          {
+            "word": "Ну",
+            "start": 0.96,
+            "end": 1.56,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "а",
+            "start": 1.56,
+            "end": 1.78,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "дальше",
+            "start": 1.78,
+            "end": 1.96,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "всё",
+            "start": 1.96,
+            "end": 2.2,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "по",
+            "start": 2.2,
+            "end": 2.4,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "классике",
+            "start": 2.4,
+            "end": 2.74,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Компания",
+            "start": 3.2,
+            "end": 3.2,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "извинилась",
+            "start": 3.2,
+            "end": 3.88,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "пообещала",
+            "start": 4.2,
+            "end": 4.48,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "что",
+            "start": 4.68,
+            "end": 4.68,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "будет",
+            "start": 4.68,
+            "end": 5,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "pet",
+            "start": 5,
+            "end": 5.24,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 150,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "friendly",
+            "start": 5.24,
+            "end": 5.54,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 150,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "что",
+            "start": 5.74,
+            "end": 5.84,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "помогает",
+            "start": 5.84,
+            "end": 6.28,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "собаке",
+            "start": 6.28,
+            "end": 6.86,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 160,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "Хотя",
+            "start": 7.16,
+            "end": 7.32,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Михаил",
+            "start": 7.32,
+            "end": 7.76,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "пишет",
+            "start": 7.76,
+            "end": 8.06,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "у",
+            "start": 8.06,
+            "end": 8.46,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "себя",
+            "start": 8.46,
+            "end": 8.46,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "на",
+            "start": 8.46,
+            "end": 8.78,
+            "line": 3,
+            "align": "right",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "странице",
+            "start": 8.78,
+            "end": 9.14,
+            "line": 3,
+            "align": "right",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "что",
+            "start": 9.32,
+            "end": 9.44,
+            "line": 1,
+            "align": "right",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "до",
+            "start": 9.44,
+            "end": 9.74,
+            "line": 1,
+            "align": "right",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "огласки",
+            "start": 9.74,
+            "end": 10.22,
+            "line": 1,
+            "align": "right",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "ничего",
+            "start": 10.22,
+            "end": 10.62,
+            "line": 2,
+            "align": "right",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "решить",
+            "start": 10.62,
+            "end": 10.92,
+            "line": 2,
+            "align": "right",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "не",
+            "start": 10.92,
+            "end": 11.1,
+            "line": 3,
+            "align": "right",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "удавалось",
+            "start": 11.1,
+            "end": 11.58,
+            "line": 3,
+            "align": "right",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "и",
+            "start": 11.58,
+            "end": 12.06,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "собакой",
+            "start": 12.06,
+            "end": 12.56,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "занимались",
+            "start": 12.56,
+            "end": 13.38,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "волонтёры",
+            "start": 13.38,
+            "end": 14.54,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Ну",
+            "start": 14.9,
+            "end": 14.94,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 104,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "в",
+            "start": 14.94,
+            "end": 15.22,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 104,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "общем",
+            "start": 15.22,
+            "end": 15.22,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 104,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "уже",
+            "start": 15.22,
+            "end": 15.66,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "даже",
+            "start": 15.66,
+            "end": 15.92,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "в",
+            "start": 15.92,
+            "end": 16.36,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Сербии",
+            "start": 16.36,
+            "end": 16.54,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 78,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "некоторые",
+            "start": 16.54,
+            "end": 17.08,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "люди",
+            "start": 17.08,
+            "end": 17.36,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "начинают",
+            "start": 17.36,
+            "end": 17.76,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "отказываться",
+            "start": 17.76,
+            "end": 18.36,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "от",
+            "start": 18.36,
+            "end": 18.62,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Додо",
+            "start": 18.62,
+            "end": 18.9,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "пиццы",
+            "start": 18.9,
+            "end": 19.2,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "хотя",
+            "start": 19.36,
+            "end": 19.48,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "тамошняя",
+            "start": 19.48,
+            "end": 19.98,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "франшиза",
+            "start": 19.98,
+            "end": 20.6,
+            "line": 1,
+            "align": "left",
+            "style": {
+              "fontSize": 76,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "вообще",
+            "start": 20.6,
+            "end": 20.88,
+            "line": 2,
+            "align": "right",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "ни",
+            "start": 20.88,
+            "end": 21.28,
+            "line": 2,
+            "align": "right",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "при",
+            "start": 21.28,
+            "end": 21.28,
+            "line": 3,
+            "align": "right",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "чём",
+            "start": 21.28,
+            "end": 21.40,
+            "line": 3,
+            "align": "right",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 5 60/40 ----------------",
+      "layout": "split",
+      "primary": {
+        "file": "a5.mov",
+        "crop": "0,15",
+        "parts": "1.29-19.53"
+      },
+      "secondary": {
+        "file": "bs.mp4",
+        "parts": "39.94-58.18"
+      },
+      "primaryPercentage": 60,
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,59.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "А",
+            "start": 1,
+            "end": 1.64
+          },
+          {
+            "word": "теперь",
+            "start": 1.64,
+            "end": 1.94
+          },
+          {
+            "word": "представьте",
+            "start": 1.94,
+            "end": 2.62
+          },
+          {
+            "word": "управляющий",
+            "start": 2.86,
+            "end": 3.4
+          },
+          {
+            "word": "видит",
+            "start": 3.4,
+            "end": 3.8
+          },
+          {
+            "word": "это",
+            "start": 3.8,
+            "end": 4.02
+          },
+          {
+            "word": "фоткает",
+            "start": 4.48,
+            "end": 4.56
+          },
+          {
+            "word": "выкладывает",
+            "start": 4.72,
+            "end": 5.12
+          },
+          {
+            "word": "на",
+            "start": 5.12,
+            "end": 5.38
+          },
+          {
+            "word": "странице",
+            "start": 5.38,
+            "end": 5.78
+          },
+          {
+            "word": "и",
+            "start": 5.78,
+            "end": 6.12
+          },
+          {
+            "word": "пишет",
+            "start": 6.12,
+            "end": 6.14
+          },
+          {
+            "word": "вот",
+            "start": 6.22,
+            "end": 6.4
+          },
+          {
+            "word": "какие",
+            "start": 6.4,
+            "end": 6.72
+          },
+          {
+            "word": "замечательные",
+            "start": 6.72,
+            "end": 7.44
+          },
+          {
+            "word": "люди",
+            "start": 7.44,
+            "end": 7.68
+          },
+          {
+            "word": "у",
+            "start": 7.68,
+            "end": 7.9
+          },
+          {
+            "word": "нас",
+            "start": 7.9,
+            "end": 8.04
+          },
+          {
+            "word": "работают",
+            "start": 8.04,
+            "end": 8.54
+          },
+          {
+            "word": "бесплатный",
+            "start": 9.02,
+            "end": 9.48
+          },
+          {
+            "word": "пиар",
+            "start": 9.48,
+            "end": 9.82
+          },
+          {
+            "word": "тысячи",
+            "start": 10.02,
+            "end": 10.38
+          },
+          {
+            "word": "репостов",
+            "start": 10.38,
+            "end": 10.94
+          },
+          {
+            "word": "и",
+            "start": 10.94,
+            "end": 11.12
+          },
+          {
+            "word": "все",
+            "start": 11.12,
+            "end": 11.34
+          },
+          {
+            "word": "счастливы",
+            "start": 11.34,
+            "end": 11.9
+          },
+          {
+            "word": "а",
+            "start": 12.26,
+            "end": 12.54
+          },
+          {
+            "word": "вместо",
+            "start": 12.54,
+            "end": 12.6
+          },
+          {
+            "word": "этого",
+            "start": 12.6,
+            "end": 13.2
+          },
+          {
+            "word": "увольнение",
+            "start": 13.2,
+            "end": 13.94
+          },
+          {
+            "word": "миллионы",
+            "start": 14.42,
+            "end": 14.42
+          },
+          {
+            "word": "на",
+            "start": 14.42,
+            "end": 14.68
+          },
+          {
+            "word": "антикризис",
+            "start": 14.68,
+            "end": 15.3
+          },
+          {
+            "word": "Одна",
+            "start": 15.98,
+            "end": 16.08
+          },
+          {
+            "word": "и",
+            "start": 16.08,
+            "end": 16.3
+          },
+          {
+            "word": "та",
+            "start": 16.3,
+            "end": 16.3
+          },
+          {
+            "word": "же",
+            "start": 16.3,
+            "end": 16.48
+          },
+          {
+            "word": "ситуация",
+            "start": 16.48,
+            "end": 17.02
+          },
+          {
+            "word": "но",
+            "start": 17.26,
+            "end": 17.54
+          },
+          {
+            "word": "разница",
+            "start": 17.54,
+            "end": 18.26
+          },
+          {
+            "word": "всего",
+            "start": 18.26,
+            "end": 18.6
+          },
+          {
+            "word": "лишь",
+            "start": 18.6,
+            "end": 18.82
+          },
+          {
+            "word": "одно",
+            "start": 18.82,
+            "end": 19.04
+          },
+          {
+            "word": "решение",
+            "start": 19.04,
+            "end": 19.52
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 6 B ----------------",
+      "layout": "full-secondary",
+      "secondary": {
+        "file": "bs.mp4",
+        "parts": "58.18-66.73"
+      },
+      "audios": [
+        {
+          "file": "a6.mov",
+          "parts": "1.37-10.2"
+        }
+      ],
+      "subtitles": {
+        "preset": "custom",
+        "width": 50,
+        "position": "50,60",
+        "words": [
+          {
+            "word": "Ну",
+            "start": 1.37,
+            "end": 1.9,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "да",
+            "start": 1.9,
+            "end": 2.08,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "формально",
+            "start": 2.36,
+            "end": 2.64,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 75,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "он",
+            "start": 2.64,
+            "end": 2.9,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 75,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "нарушил",
+            "start": 2.9,
+            "end": 3.2,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 75,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "правила",
+            "start": 3.2,
+            "end": 3.68,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 150,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "но",
+            "start": 3.84,
+            "end": 3.98,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "вопрос",
+            "start": 3.98,
+            "end": 4.46,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "не",
+            "start": 4.46,
+            "end": 4.82,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "имею",
+            "start": 4.82,
+            "end": 5.04,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "ли",
+            "start": 5.04,
+            "end": 5.24,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "я",
+            "start": 5.24,
+            "end": 5.56,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 80,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "право",
+            "start": 5.56,
+            "end": 5.68,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 140,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "уволить",
+            "start": 5.68,
+            "end": 6.1,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 140,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "а",
+            "start": 6.26,
+            "end": 6.52,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 120,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "стоит",
+            "start": 6.52,
+            "end": 6.6,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 150,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "ли",
+            "start": 6.6,
+            "end": 6.8,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 150,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "оно",
+            "start": 6.8,
+            "end": 7.1,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "того?",
+            "start": 7.1,
+            "end": 7.32,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "И",
+            "start": 7.84,
+            "end": 8,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 105,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "мне",
+            "start": 8,
+            "end": 8.34,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 105,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "кажется",
+            "start": 8.34,
+            "end": 8.76,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 105,
+              "fontFamily": "Great Vibes",
+              "fontColor": "#fffda3"
+            }
+          },
+          {
+            "word": "ответ",
+            "start": 8.9,
+            "end": 9.46,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "очевиден",
+            "start": 9.46,
+            "end": 9.91,
+            "line": 3,
+            "align": "center",
+            "style": {
+              "fontSize": 100,
+              "fontFamily": "Gilroy"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 7 A ----------------",
+      "layout": "full-primary",
+      "primary": {
+        "file": "a7.mov",
+        "parts": "1.39-6.8"
+      },
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,69.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "Подписывайся",
+            "start": 1.5,
+            "end": 2.34
+          },
+          {
+            "word": "Здесь",
+            "start": 2.34,
+            "end": 2.64
+          },
+          {
+            "word": "разбираем",
+            "start": 2.64,
+            "end": 3.16
+          },
+          {
+            "word": "бизнес",
+            "start": 3.16,
+            "end": 3.52
+          },
+          {
+            "word": "решения",
+            "start": 3.52,
+            "end": 4.02
+          },
+          {
+            "word": "Иногда",
+            "start": 4.44,
+            "end": 4.5
+          },
+          {
+            "word": "гениальные",
+            "start": 4.5,
+            "end": 5.08
+          },
+          {
+            "word": "а",
+            "start": 5.36,
+            "end": 5.8
+          },
+          {
+            "word": "иногда",
+            "start": 5.8,
+            "end": 5.88
+          },
+          {
+            "word": "вот",
+            "start": 5.88,
+            "end": 6.42
+          },
+          {
+            "word": "такие",
+            "start": 6.42,
+            "end": 6.58
+          }
+        ]
+      }
+    }
+  ]
+}

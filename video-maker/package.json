@@ -1,0 +1,31 @@
+{
+  "name": "video-maker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated video renderer using FFmpeg",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "detect": "tsx src/commands/detect.ts",
+    "rename": "tsx src/commands/rename.ts",
+    "transfer": "tsx src/commands/transfer.ts",
+    "loudnorm": "tsx src/commands/loudnorm.ts",
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "fluent-ffmpeg": "^2.1.3",
+    "openai": "^6.22.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.34.5",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/fluent-ffmpeg": "^2.1.27",
+    "@types/node": "^22.13.4",
+    "@types/qrcode-terminal": "^0.12.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

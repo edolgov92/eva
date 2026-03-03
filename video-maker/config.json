@@ -1,0 +1,324 @@
+{
+  "basePath": "../me/videos/immortal/videos/test",
+  "outputName": "final_video.mp4",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "scenes": [
+    {
+      "name": "---------------- SCENE 1 ----------------",
+      "layout": "split",
+      "primary": {
+        "file": "a1.mov",
+        "crop": {
+          "x": 0,
+          "y": 0
+        },
+        "parts": [
+          {
+            "start": 1.54,
+            "end": 5.55
+          }
+        ]
+      },
+      "secondary": {
+        "file": "b1.mp4",
+        "parts": [
+          {
+            "start": 60,
+            "end": 120
+          }
+        ]
+      },
+      "audios": [
+        {
+          "file": "a1.mov",
+          "parts": [
+            {
+              "start": 1.54,
+              "end": 5.55
+            }
+          ]
+        }
+      ],
+      "primaryPercentage": 40,
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": {
+          "x": 50,
+          "y": 39.8
+        },
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "Этот",
+            "start": 0,
+            "end": 0.28
+          },
+          {
+            "word": "парень",
+            "start": 0.28,
+            "end": 0.68
+          },
+          {
+            "word": "запустил",
+            "start": 0.68,
+            "end": 1.16
+          },
+          {
+            "word": "подписку",
+            "start": 1.16,
+            "end": 1.72
+          },
+          {
+            "word": "на",
+            "start": 1.72,
+            "end": 1.8
+          },
+          {
+            "word": "бессмертие",
+            "start": 1.8,
+            "end": 2.58
+          },
+          {
+            "word": "за",
+            "start": 2.58,
+            "end": 2.64
+          },
+          {
+            "word": "1",
+            "start": 2.64,
+            "end": 3.02
+          },
+          {
+            "word": "миллион",
+            "start": 3.02,
+            "end": 3.26
+          },
+          {
+            "word": "долларов",
+            "start": 3.26,
+            "end": 3.64
+          },
+          {
+            "word": "в",
+            "start": 3.64,
+            "end": 3.84
+          },
+          {
+            "word": "год",
+            "start": 3.84,
+            "end": 3.98
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 2 ----------------",
+      "layout": "full-secondary",
+      "secondary": {
+        "file": "b2.mp4",
+        "parts": [
+          {
+            "start": "2:00",
+            "end": "2:30"
+          }
+        ]
+      },
+      "audios": [
+        {
+          "file": "a2.mov",
+          "parts": [
+            {
+              "start": 0.41,
+              "end": 5.12
+            }
+          ]
+        }
+      ],
+      "subtitles": {
+        "preset": "custom",
+        "width": 50,
+        "position": {
+          "x": 50,
+          "y": 60
+        },
+        "words": [
+          {
+            "word": "Тот",
+            "start": 0,
+            "end": 0.3,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "самый",
+            "start": 0.3,
+            "end": 0.64,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "биохакер",
+            "start": 0.64,
+            "end": 1.26,
+            "line": 1,
+            "align": "center",
+            "style": {
+              "fontSize": 70,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Брайан",
+            "start": 1.26,
+            "end": 1.56,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy",
+              "fontColor": "#ffe396"
+            }
+          },
+          {
+            "word": "Джонсон",
+            "start": 1.56,
+            "end": 2,
+            "line": 2,
+            "align": "center",
+            "style": {
+              "fontSize": 90,
+              "fontFamily": "Gilroy",
+              "fontColor": "#ffe396"
+            }
+          },
+          {
+            "word": "открыл",
+            "start": 1.8,
+            "end": 2.5,
+            "line": 3,
+            "align": "left",
+            "style": {
+              "fontSize": 140,
+              "fontFamily": "Great Vibes"
+            }
+          },
+          {
+            "word": "закрытый",
+            "start": 2.5,
+            "end": 2.94,
+            "line": 1,
+            "align": "right",
+            "style": {
+              "fontSize": 56,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "вип",
+            "start": 2.94,
+            "end": 3.14,
+            "line": 1,
+            "align": "right",
+            "style": {
+              "fontSize": 56,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "клуб",
+            "start": 3.14,
+            "end": 3.38,
+            "line": 1,
+            "align": "right",
+            "style": {
+              "fontSize": 56,
+              "fontFamily": "Gilroy"
+            }
+          },
+          {
+            "word": "Immortals",
+            "start": 3.38,
+            "end": 4.12,
+            "line": 2,
+            "align": "left",
+            "style": {
+              "fontSize": 109,
+              "fontFamily": "Gilroy"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 3 ----------------",
+      "layout": "picture-in-picture",
+      "primary": {
+        "file": "a3.mov",
+        "parts": [
+          {
+            "start": 1.18,
+            "end": 3.42
+          }
+        ]
+      },
+      "secondary": "i3.webp",
+      "audios": [
+        {
+          "file": "a3.mov",
+          "parts": [
+            {
+              "start": 1.18,
+              "end": 3.42
+            }
+          ]
+        }
+      ],
+      "pipConfig": {
+        "width": "80%",
+        "bottom": "10%",
+        "border": {
+          "width": 4,
+          "color": "#ffffff"
+        }
+      },
+      "subtitles": {
+        "preset": "basic",
+        "words": [
+          {
+            "word": "за",
+            "start": 0,
+            "end": 0.92
+          },
+          {
+            "word": "эти",
+            "start": 0.92,
+            "end": 1.16
+          },
+          {
+            "word": "деньги",
+            "start": 1.16,
+            "end": 1.78
+          }
+        ]
+      }
+    }
+  ]
+}

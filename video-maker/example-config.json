@@ -1,0 +1,102 @@
+{
+  "basePath": "../me/videos/immortal/videos/test",
+  "outputName": "final_video.mp4",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "scenes": [
+    {
+      "layout": "split",
+      "primary": {
+        "file": "a1.mov",
+        "crop": {
+          "x": 0,
+          "y": 0
+        },
+        "parts": [
+          {
+            "start": 1.54,
+            "end": 5.55
+          }
+        ]
+      },
+      "secondary": {
+        "file": "b1.mp4",
+        "parts": [
+          {
+            "start": 60,
+            "end": 120
+          }
+        ]
+      },
+      "audios": [
+        {
+          "file": "a1.mov",
+          "parts": [
+            {
+              "start": 1.54,
+              "end": 5.55
+            }
+          ]
+        }
+      ],
+      "primaryPercentage": 40
+    },
+    {
+      "layout": "full-secondary",
+      "secondary": {
+        "file": "b2.mp4",
+        "parts": [
+          {
+            "start": 60,
+            "end": 120
+          }
+        ]
+      },
+      "audios": [
+        {
+          "file": "a2.mov",
+          "parts": [
+            {
+              "start": 0.41,
+              "end": 5.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "picture-in-picture",
+      "primary": {
+        "file": "a3.mov",
+        "parts": [
+          {
+            "start": 1.18,
+            "end": 3.42
+          }
+        ]
+      },
+      "secondary": "i3.webp",
+      "audios": [
+        {
+          "file": "a3.mov",
+          "parts": [
+            {
+              "start": 1.18,
+              "end": 3.42
+            }
+          ]
+        }
+      ],
+      "pipConfig": {
+        "width": "80%",
+        "bottom": "10%",
+        "border": {
+          "width": 4,
+          "color": "#ffffff"
+        }
+      }
+    }
+  ]
+}

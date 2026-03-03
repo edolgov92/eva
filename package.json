@@ -1,0 +1,16 @@
+{
+  "name": "eva",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "project": "node run.js project",
+    "start": "node run.js start",
+    "detect": "node run.js detect",
+    "rename": "node run.js rename",
+    "transfer": "node run.js transfer",
+    "audio": "node run.js loudnorm"
+  },
+  "devDependencies": {
+    "@types/qrcode-terminal": "^0.12.2"
+  }
+}

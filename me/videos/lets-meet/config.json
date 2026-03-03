@@ -1,0 +1,638 @@
+{
+  "basePath": "./videos",
+  "outputName": "initial.mp4",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "scenes": [
+    {
+      "name": "---------------- SCENE 1 — ХУК ----------------",
+      "layout": "full-primary",
+      "primary": {
+        "file": "a1.mov",
+        "parts": "1.00-8.42"
+      },
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,69.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "Все",
+            "start": 0,
+            "end": 1.28
+          },
+          {
+            "word": "настолько",
+            "start": 1.28,
+            "end": 1.8
+          },
+          {
+            "word": "помешались",
+            "start": 1.8,
+            "end": 2.36
+          },
+          {
+            "word": "на",
+            "start": 2.36,
+            "end": 2.58
+          },
+          {
+            "word": "блогерском",
+            "start": 2.58,
+            "end": 3.14
+          },
+          {
+            "word": "контенте",
+            "start": 3.14,
+            "end": 3.82
+          },
+          {
+            "word": "что",
+            "start": 3.86,
+            "end": 4.06
+          },
+          {
+            "word": "забыли",
+            "start": 4.06,
+            "end": 4.78
+          },
+          {
+            "word": "одну",
+            "start": 4.78,
+            "end": 5.18
+          },
+          {
+            "word": "простую",
+            "start": 5.18,
+            "end": 5.6
+          },
+          {
+            "word": "вещь",
+            "start": 5.6,
+            "end": 6.32
+          },
+          {
+            "word": "–",
+            "start": 6.32,
+            "end": 6.44
+          },
+          {
+            "word": "Соцсети",
+            "start": 6.44,
+            "end": 6.82
+          },
+          {
+            "word": "еще",
+            "start": 6.82,
+            "end": 7.34
+          },
+          {
+            "word": "и",
+            "start": 7.34,
+            "end": 7.46
+          },
+          {
+            "word": "для",
+            "start": 7.46,
+            "end": 7.58
+          },
+          {
+            "word": "общения",
+            "start": 7.58,
+            "end": 8.1
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 2 — ПОСЫЛ ----------------",
+      "layout": "full-primary",
+      "primary": {
+        "file": "a2.mov",
+        "parts": "1.05-7.57"
+      },
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,69.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "Я",
+            "start": 0.9,
+            "end": 1.52
+          },
+          {
+            "word": "в",
+            "start": 1.52,
+            "end": 1.68
+          },
+          {
+            "word": "вас",
+            "start": 1.68,
+            "end": 1.88
+          },
+          {
+            "word": "верю",
+            "start": 1.88,
+            "end": 2.08
+          },
+          {
+            "word": "поэтому",
+            "start": 2.34,
+            "end": 2.48
+          },
+          {
+            "word": "давайте",
+            "start": 2.48,
+            "end": 2.86
+          },
+          {
+            "word": "на",
+            "start": 2.86,
+            "end": 3.04
+          },
+          {
+            "word": "секунду",
+            "start": 3.04,
+            "end": 3.4
+          },
+          {
+            "word": "забудем",
+            "start": 3.4,
+            "end": 3.84
+          },
+          {
+            "word": "про",
+            "start": 3.84,
+            "end": 4.14
+          },
+          {
+            "word": "алгоритмы",
+            "start": 4.14,
+            "end": 4.72
+          },
+          {
+            "word": "охваты",
+            "start": 4.96,
+            "end": 5.34
+          },
+          {
+            "word": "и",
+            "start": 5.34,
+            "end": 5.38
+          },
+          {
+            "word": "воронки",
+            "start": 5.38,
+            "end": 5.84
+          },
+          {
+            "word": "и",
+            "start": 5.84,
+            "end": 6.16
+          },
+          {
+            "word": "просто",
+            "start": 6.16,
+            "end": 6.56
+          },
+          {
+            "word": "познакомимся",
+            "start": 6.56,
+            "end": 7.26
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 3 — О СЕБЕ ----------------",
+      "layout": "full-primary",
+      "primary": {
+        "file": "a3.mov",
+        "parts": "1.14-18.31"
+      },
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,69.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "Меня",
+            "start": 1,
+            "end": 1.6
+          },
+          {
+            "word": "зовут",
+            "start": 1.6,
+            "end": 2.08
+          },
+          {
+            "word": "Евгений",
+            "start": 2.08,
+            "end": 2.5
+          },
+          {
+            "word": "Работаю",
+            "start": 2.9,
+            "end": 2.96
+          },
+          {
+            "word": "в",
+            "start": 2.96,
+            "end": 3.2
+          },
+          {
+            "word": "IT",
+            "start": 3.2,
+            "end": 3.24
+          },
+          {
+            "word": "больше",
+            "start": 3.24,
+            "end": 3.6
+          },
+          {
+            "word": "14",
+            "start": 3.6,
+            "end": 4.14
+          },
+          {
+            "word": "лет",
+            "start": 4.14,
+            "end": 4.4
+          },
+          {
+            "word": "Разбираюсь",
+            "start": 4.52,
+            "end": 5.04
+          },
+          {
+            "word": "в",
+            "start": 5.04,
+            "end": 5.32
+          },
+          {
+            "word": "невро",
+            "start": 5.5,
+            "end": 6.3
+          },
+          {
+            "word": "ЕВРО...",
+            "start": 6.3,
+            "end": 7.8
+          },
+          {
+            "word": "В нейросетях",
+            "start": 7.8,
+            "end": 8.4
+          },
+          {
+            "word": "Помогаю",
+            "start": 8.78,
+            "end": 9.52
+          },
+          {
+            "word": "людям",
+            "start": 9.52,
+            "end": 9.78
+          },
+          {
+            "word": "с",
+            "start": 9.78,
+            "end": 9.96
+          },
+          {
+            "word": "карьерой",
+            "start": 9.96,
+            "end": 10.36
+          },
+          {
+            "word": "в",
+            "start": 10.36,
+            "end": 10.56
+          },
+          {
+            "word": "IT",
+            "start": 10.56,
+            "end": 10.8
+          },
+          {
+            "word": "Снимаю",
+            "start": 11.3,
+            "end": 11.44
+          },
+          {
+            "word": "ролики",
+            "start": 11.44,
+            "end": 11.72
+          },
+          {
+            "word": "про",
+            "start": 11.72,
+            "end": 11.94
+          },
+          {
+            "word": "бизнес",
+            "start": 11.94,
+            "end": 12.24
+          },
+          {
+            "word": "и технологии",
+            "start": 12.24,
+            "end": 12.84
+          },
+          {
+            "word": "И",
+            "start": 12.84,
+            "end": 13.14
+          },
+          {
+            "word": "с",
+            "start": 13.14,
+            "end": 13.34
+          },
+          {
+            "word": "каждым",
+            "start": 13.34,
+            "end": 13.5
+          },
+          {
+            "word": "годом",
+            "start": 13.5,
+            "end": 14.52
+          },
+          {
+            "word": "немного",
+            "start": 14.52,
+            "end": 15.18
+          },
+          {
+            "word": "толстею",
+            "start": 15.18,
+            "end": 15.7
+          },
+          {
+            "word": "Вот",
+            "start": 16.26,
+            "end": 16.66
+          },
+          {
+            "word": "наверное",
+            "start": 16.84,
+            "end": 17.02
+          },
+          {
+            "word": "и",
+            "start": 17.22,
+            "end": 17.22
+          },
+          {
+            "word": "все",
+            "start": 17.22,
+            "end": 17.44
+          },
+          {
+            "word": "чем",
+            "start": 17.54,
+            "end": 17.56
+          },
+          {
+            "word": "я",
+            "start": 17.56,
+            "end": 17.86
+          },
+          {
+            "word": "занимаюсь",
+            "start": 17.86,
+            "end": 18.3
+          }
+        ]
+      }
+    },
+    {
+      "name": "---------------- SCENE 4 — CTA ----------------",
+      "layout": "full-primary",
+      "primary": {
+        "file": "a4.mov",
+        "parts": "1.00-14.5"
+      },
+      "subtitles": {
+        "preset": "basic",
+        "width": 60,
+        "maxWords": 2,
+        "revealWords": 10,
+        "position": "50,69.8",
+        "style": {
+          "fontFamily": "Gilroy",
+          "fontSize": 80,
+          "bold": true
+        },
+        "words": [
+          {
+            "word": "А",
+            "start": 0.84,
+            "end": 1.38
+          },
+          {
+            "word": "вы",
+            "start": 1.38,
+            "end": 1.52
+          },
+          {
+            "word": "кто?",
+            "start": 1.52,
+            "end": 1.82
+          },
+          {
+            "word": "Чем",
+            "start": 2.06,
+            "end": 2.44
+          },
+          {
+            "word": "занимаетесь?",
+            "start": 2.44,
+            "end": 2.84
+          },
+          {
+            "word": "Напишите",
+            "start": 2.96,
+            "end": 3.32
+          },
+          {
+            "word": "в",
+            "start": 3.32,
+            "end": 3.52
+          },
+          {
+            "word": "комментариях",
+            "start": 3.52,
+            "end": 4.04
+          },
+          {
+            "word": "если",
+            "start": 4.2,
+            "end": 4.34
+          },
+          {
+            "word": "не",
+            "start": 4.34,
+            "end": 4.62
+          },
+          {
+            "word": "поленитесь",
+            "start": 4.62,
+            "end": 5.18
+          },
+          {
+            "word": "а",
+            "start": 5.46,
+            "end": 5.5
+          },
+          {
+            "word": "я",
+            "start": 5.5,
+            "end": 5.84
+          },
+          {
+            "word": "скажу",
+            "start": 5.84,
+            "end": 6.32
+          },
+          {
+            "word": "заменят",
+            "start": 6.58,
+            "end": 6.8
+          },
+          {
+            "word": "ли",
+            "start": 6.8,
+            "end": 6.98
+          },
+          {
+            "word": "вас",
+            "start": 6.98,
+            "end": 7.24
+          },
+          {
+            "word": "роботы",
+            "start": 7.24,
+            "end": 7.54
+          },
+          {
+            "word": "через",
+            "start": 7.54,
+            "end": 7.8
+          },
+          {
+            "word": "5",
+            "start": 7.8,
+            "end": 8.06
+          },
+          {
+            "word": "лет",
+            "start": 8.06,
+            "end": 8.3
+          },
+          {
+            "word": "Ну",
+            "start": 8.9,
+            "end": 9.02
+          },
+          {
+            "word": "без",
+            "start": 9.3,
+            "end": 9.6
+          },
+          {
+            "word": "шуток",
+            "start": 9.6,
+            "end": 9.72
+          },
+          {
+            "word": "мне",
+            "start": 9.82,
+            "end": 9.9
+          },
+          {
+            "word": "правда",
+            "start": 9.9,
+            "end": 10.24
+          },
+          {
+            "word": "интересно",
+            "start": 10.24,
+            "end": 10.74
+          },
+          {
+            "word": "Может",
+            "start": 11.1,
+            "end": 11.14
+          },
+          {
+            "word": "делаете",
+            "start": 11.14,
+            "end": 11.74
+          },
+          {
+            "word": "что-то",
+            "start": 11.74,
+            "end": 11.94
+          },
+          {
+            "word": "интересненькое",
+            "start": 11.94,
+            "end": 12.38
+          },
+          {
+            "word": "прямо",
+            "start": 12.38,
+            "end": 12.64
+          },
+          {
+            "word": "сейчас?",
+            "start": 12.64,
+            "end": 13.06
+          },
+          {
+            "word": "В",
+            "start": 13.42,
+            "end": 13.8
+          },
+          {
+            "word": "общем",
+            "start": 13.8,
+            "end": 13.8
+          },
+          {
+            "word": "пишите",
+            "start": 13.8,
+            "end": 14.1
+          }
+        ]
+      }
+    }
+  ]
+}
